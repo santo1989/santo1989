@@ -62,6 +62,19 @@ I work end to end: PHP/Laravel and Go on the backend, JavaScript and Blade on th
 
 ## Featured Projects
 
+### ⭐ Flagship: SAi-Planner — Dynamic Automatic RMG Sewing Planning System
+
+A web-based, conflict-aware sewing line scheduler I designed and built for the Ready-Made Garments industry. It allocates purchase orders across sewing lines using workday calendars, daily capacity, historical line efficiency, learning curves and shipment deadlines.
+
+- **Planning engine:** auto-planning optimizer, capacity validator, conflict detection and cascade rescheduling
+- **Operations:** line loading plan, material readiness gate, TnA board with critical path, execution tracking and plan locking, KPI and exception analytics
+- **AI:** Planner Buddy assistant (Gemini / Claude with anonymized data), BI Engine and Planner Copilot advisors for line allocation and shortfall mitigation
+- **Platform:** multi-tenant, ERP profile mapping over Oracle ERP + SQL Server, role-based access, licensing, automated test suites
+
+**Stack:** PHP · JavaScript · Oracle · SQL Server · REST API &nbsp;·&nbsp; *Proprietary — source private, demo on request*
+
+### Other projects
+
 | Project | What it does | Stack |
 | --- | --- | --- |
 | [PCM](https://github.com/santo1989/PCM) | Personal cash-management app — cash accounts, 50/30/20 budgeting, and spend analytics | Laravel · MySQL · Power BI |
