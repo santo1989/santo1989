@@ -84,6 +84,26 @@ A web-based, conflict-aware sewing line scheduler I designed and built for the R
 | [Go Task Manager](https://github.com/santo1989/go_project_task_manage) | RESTful task-management API with user authentication | Go · SQLite |
 | [Mini Support Ticketing System](https://github.com/santo1989/Mini-Support-Ticketing-System) | REST backend for managing customer support tickets | PHP · MySQL |
 
+## Enterprise & RMG Systems
+
+Production systems I built for Northern Tosrifa Group factories and client companies. Source code is private; demos on request.
+
+| System | What it does | Stack |
+| --- | --- | --- |
+| SAi-Planner | AI-assisted, conflict-aware sewing line planning (see flagship above) | PHP · Oracle · SQL Server |
+| FAL TNA / Order Management | Time-and-Action and order tracking that cut production delays by 60% | Laravel · SQL Server |
+| FAL Texebo Production ERP | End-to-end garment production tracking from cutting to shipment | Laravel · SQL Server |
+| FAL Commercial | Sales contracts, revisions, utilization declarations, import and export tracking | Laravel · SQL Server |
+| Real-time Production Monitoring | Hourly sewing output, alter and reject monitoring by floor, line and style | Laravel · Oracle ERP |
+| NTG Executive BI Dashboard | C-suite dashboard for MD, CEO and CFO over Oracle ERP data | PHP · Oracle |
+| BI Development Data & Power BI Portfolio | Oracle-to-SQL Server pipeline and Power BI reports for OTD%, budget, cost and NPT | SQL Server · Power BI · DAX |
+| Worker Matrix & Recruitment | 12-tier worker grading with a recruitment and salary approval pipeline | Laravel · SQL Server |
+| KPI & Performance Management | KPI scoring engine and Performance Management System | Laravel · SQL Server |
+| Head Office Bill Tracking | Paper bill register replaced by a Front Desk to Accounts to Audit workflow | Laravel · MySQL |
+| Store Accessory Automation | Barcode-based store automation that cut inventory errors by 50% | Laravel |
+| Inventory SaaS & PWA | Multi-tenant and single-company inventory, purchasing and sales platforms | Laravel 10 · Alpine.js |
+| Banking System | High-throughput transactions with row-level locks and idempotency keys | Laravel · Redis |
+
 ## Experience
 
 | Role | Organisation | Period |
